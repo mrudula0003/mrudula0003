@@ -51,6 +51,8 @@ I'm a **Frontend Developer at Coditas** with nearly 2 years of experience across
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge" alt="JavaScript"/>
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge" alt="HTML5"/>
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge" alt="CSS3"/>
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge" alt="PHP"/>
+
 </p>
 
 ### 🔄 State Management & Angular Concepts
@@ -70,6 +72,7 @@ I'm a **Frontend Developer at Coditas** with nearly 2 years of experience across
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge" alt="Node.js"/>
   <img src="https://img.shields.io/badge/REST_APIs-02569B?style=for-the-badge" alt="REST APIs"/>
   <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge" alt="Postman"/>
+<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge" alt="Java"/>
   <img src="https://img.shields.io/badge/Gemini_API-8E75B2?style=for-the-badge" alt="Gemini API"/>
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge" alt="MySQL"/>
   <img src="https://img.shields.io/badge/Oracle_SQL-F80000?style=for-the-badge" alt="Oracle SQL"/>
